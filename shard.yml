@@ -1,0 +1,10 @@
+name: ara3842
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Keyboard Navigation Dojo — hands-on keyboard & shortcuts trainer with progressive exercises and immediate feedback (ARA 3842, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3842:
+    main: src/main.cr
