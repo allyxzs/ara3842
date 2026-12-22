@@ -1,0 +1,33 @@
+{
+ "n": 3842,
+ "name": "Keyboard Navigation Dojo",
+ "function": "hands-on keyboard & shortcuts trainer with progressive exercises and immediate feedback",
+ "palette": "#22d3ee",
+ "layout": "split",
+ "port": 38420,
+ "defaults": [
+  5.0,
+  33.0,
+  8.0,
+  70.0
+ ],
+ "result": [
+  165.0,
+  40.0,
+  28.0,
+  20.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Exercises per session",
+  "Success rate so far (%)"
+ ],
+ "outputs": [
+  "Practice minutes per week",
+  "Exercises per week",
+  "Successful exercises per week",
+  "Sessions in 4 weeks"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M42 110 L54 12 M78 110 L66 12 M30 92 H90 M36 62 H84 M42 34 H78\" stroke=\"#22d3ee\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"
+}
